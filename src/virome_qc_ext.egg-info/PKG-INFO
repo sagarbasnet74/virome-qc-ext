@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: virome-qc-ext
+Version: 0.1.0
+Summary: Expected range reporting extension for virome-qc
+Requires-Python: >=3.10
+Requires-Dist: pydantic>=2.0
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: pyyaml
+Requires-Dist: jinja2
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Requires-Dist: black; extra == "dev"
+Requires-Dist: ruff; extra == "dev"
+Requires-Dist: mypy; extra == "dev"
+Requires-Dist: jupyter; extra == "dev"

@@ -1,0 +1,156 @@
+{
+  "tool_version": "0.1.0",
+  "profile": "stool-vlp-tagmentation",
+  "reads_input": 1000000,
+  "reads_passed": 884442,
+  "survival_rate": 0.20,
+  "unique_reads": 857942,
+  "qc_survival_rate": 0.30,
+  "pairs_passed": 0,
+  "singletons": 0,
+  "pairs_merged": 0,
+  "modules": [
+    {
+      "name": "adapter",
+      "reads_processed": 1000000,
+      "reads_removed": 50000,
+      "reads_modified": 80000,
+      "bases_removed": 120000,
+      "extra": {
+        "adapters_found_3prime": 45000,
+        "adapters_found_internal": 5000
+      }
+    },
+    {
+      "name": "polyx",
+      "reads_processed": 950000,
+      "reads_removed": 0,
+      "reads_modified": 15000,
+      "bases_removed": 45000,
+      "extra": {}
+    },
+    {
+      "name": "n_filter",
+      "reads_processed": 950000,
+      "reads_removed": 5000,
+      "reads_modified": 0,
+      "bases_removed": 0,
+      "extra": {}
+    },
+    {
+      "name": "quality",
+      "reads_processed": 945000,
+      "reads_removed": 25000,
+      "reads_modified": 0,
+      "bases_removed": 750000,
+      "extra": {}
+    },
+    {
+      "name": "complexity",
+      "reads_processed": 920000,
+      "reads_removed": 8000,
+      "reads_modified": 0,
+      "bases_removed": 0,
+      "extra": {}
+    },
+    {
+      "name": "dedup",
+      "reads_processed": 912000,
+      "reads_removed": 142057,
+      "reads_modified": 0,
+      "bases_removed": 0,
+      "extra": {}
+    },
+    {
+      "name": "contaminant",
+      "reads_processed": 912000,
+      "reads_removed": 15000,
+      "reads_modified": 0,
+      "bases_removed": 0,
+      "extra": {
+        "rrna_removed": 12000,
+        "phix_removed": 3000
+      }
+    },
+    {
+      "name": "rrna",
+      "reads_processed": 897000,
+      "reads_removed": 8000,
+      "reads_modified": 0,
+      "bases_removed": 0,
+      "extra": {}
+    },
+    {
+      "name": "host",
+      "reads_processed": 889000,
+      "reads_removed": 50000,
+      "reads_modified": 0,
+      "bases_removed": 0,
+      "extra": {}
+    },
+    {
+      "name": "erv",
+      "reads_processed": 839000,
+      "reads_removed": 0,
+      "reads_modified": 0,
+      "bases_removed": 0,
+      "extra": {}
+    },
+    {
+      "name": "length_filter",
+      "reads_processed": 839000,
+      "reads_removed": 5000,
+      "reads_modified": 0,
+      "bases_removed": 0,
+      "extra": {}
+    }
+  ],
+  "flags": [],
+  "quality_tier": "FAIL",
+  "qa_stats": null,
+  "provenance": null,
+  "ingestion": {
+    "reads_scanned": 50000,
+    "platform": {
+      "model": "NovaSeq6000",
+      "chemistry": "SBS",
+      "patterned_flowcell": true
+    },
+    "read_length": 150,
+    "paired": false,
+    "mean_quality": 36.14,
+    "mean_gc": 0.25,
+    "n_rate": 0.001,
+    "complexity_p2": 0.8303,
+    "quality_binned": true,
+    "dominant_adapter": "Nextera",
+    "adapter_3prime_rate": 0.045,
+    "adapter_internal_rate": 0.005,
+    "r2_quality_delta": null
+  },
+  "parameters": {
+    "quality_assessment": {
+      "min_survival_rate": 0.3,
+      "max_rrna_fraction": 0.05,
+      "max_host_fraction": 0.2,
+      "max_duplicate_rate": 0.5,
+      "expected_gc_range": [
+        0.4,
+        0.46
+      ]
+    }
+  },
+  "erv_analysis": null,
+  "contamination_summary": {
+    "biological_contamination_removed": 65535,
+    "biological_contamination_fraction": 0.35,
+    "technical_artifacts_removed": 120676,
+    "technical_artifacts_fraction": 0.120676,
+    "total_removed": 186211,
+    "total_removed_fraction": 0.186211,
+    "dedup_removed": 142057,
+    "dedup_fraction": 0.142057,
+    "unique_reads": 857942,
+    "qc_survival_rate": 0.935477
+  }
+}

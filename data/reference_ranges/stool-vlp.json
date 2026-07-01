@@ -1,0 +1,102 @@
+{
+  "survival_rate": {
+    "metric": "survival_rate",
+    "profile": "stool-vlp-tagmentation",
+    "mean": 0.734407,
+    "std": 0.263488,
+    "min": 0.207431,
+    "max": 1.0,
+    "n_samples": 6,
+    "unit": null
+  },
+  "qc_survival_rate": {
+    "metric": "qc_survival_rate",
+    "profile": "stool-vlp-tagmentation",
+    "mean": 0.821093,
+    "std": 0.255904,
+    "min": 0.309285,
+    "max": 1.0,
+    "n_samples": 6,
+    "unit": null
+  },
+  "dedup_fraction": {
+    "metric": "dedup_fraction",
+    "profile": "stool-vlp-tagmentation",
+    "mean": 0.141782,
+    "std": 0.022791,
+    "min": 0.096199,
+    "max": 0.187365,
+    "n_samples": 6,
+    "unit": null
+  },
+  "biological_contamination_fraction": {
+    "metric": "biological_contamination_fraction",
+    "profile": "stool-vlp-tagmentation",
+    "mean": 0.115988,
+    "std": 0.115267,
+    "min": 0.0,
+    "max": 0.346523,
+    "n_samples": 6,
+    "unit": null
+  },
+  "technical_artifacts_fraction": {
+    "metric": "technical_artifacts_fraction",
+    "profile": "stool-vlp-tagmentation",
+    "mean": 0.120344,
+    "std": 0.015089,
+    "min": 0.090166,
+    "max": 0.150523,
+    "n_samples": 6,
+    "unit": null
+  },
+  "mean_gc": {
+    "metric": "mean_gc",
+    "profile": "stool-vlp-tagmentation",
+    "mean": 0.397683,
+    "std": 0.072862,
+    "min": 0.25196,
+    "max": 0.543407,
+    "n_samples": 6,
+    "unit": null
+  },
+  "mean_quality": {
+    "metric": "mean_quality",
+    "profile": "stool-vlp-tagmentation",
+    "mean": 35.441667,
+    "std": 1.249407,
+    "min": 32.942854,
+    "max": 37.94048,
+    "n_samples": 6,
+    "unit": null
+  },
+  "complexity_p2": {
+    "metric": "complexity_p2",
+    "profile": "stool-vlp-tagmentation",
+    "mean": 0.85895,
+    "std": 0.025088,
+    "min": 0.808774,
+    "max": 0.909126,
+    "n_samples": 6,
+    "unit": null
+  },
+  "adapter_3prime_rate": {
+    "metric": "adapter_3prime_rate",
+    "profile": "stool-vlp-tagmentation",
+    "mean": 0.045,
+    "std": 0.0,
+    "min": 0.045,
+    "max": 0.045,
+    "n_samples": 6,
+    "unit": null
+  },
+  "adapter_internal_rate": {
+    "metric": "adapter_internal_rate",
+    "profile": "stool-vlp-tagmentation",
+    "mean": 0.005,
+    "std": 0.0,
+    "min": 0.005,
+    "max": 0.005,
+    "n_samples": 6,
+    "unit": null
+  }
+}

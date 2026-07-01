@@ -1,0 +1,2 @@
+[console_scripts]
+virome-qc-ext = virome_qc_ext.cli:main

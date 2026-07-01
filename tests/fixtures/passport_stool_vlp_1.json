@@ -1,0 +1,54 @@
+{
+  "tool_version": "0.1.0",
+  "profile": "stool-vlp-tagmentation",
+  "reads_input": 1000000,
+  "reads_passed": 850000,
+  "survival_rate": 0.85,
+  "unique_reads": 850000,
+  "qc_survival_rate": 0.92,
+  "pairs_passed": 0,
+  "singletons": 0,
+  "pairs_merged": 0,
+  "modules": [],
+  "flags": [],
+  "quality_tier": "PASS",
+  "qa_stats": null,
+  "provenance": null,
+  "ingestion": {
+    "reads_scanned": 50000,
+    "platform": {"model": "NovaSeq6000", "chemistry": "SBS", "patterned_flowcell": true},
+    "read_length": 150,
+    "paired": false,
+    "mean_quality": 35.5,
+    "mean_gc": 0.43,
+    "n_rate": 0.001,
+    "complexity_p2": 0.85,
+    "quality_binned": true,
+    "dominant_adapter": "Nextera",
+    "adapter_3prime_rate": 0.045,
+    "adapter_internal_rate": 0.005,
+    "r2_quality_delta": null
+  },
+  "parameters": {
+    "quality_assessment": {
+      "min_survival_rate": 0.30,
+      "max_rrna_fraction": 0.05,
+      "max_host_fraction": 0.20,
+      "max_duplicate_rate": 0.50,
+      "expected_gc_range": [0.40, 0.46]
+    }
+  },
+  "erv_analysis": null,
+  "contamination_summary": {
+    "biological_contamination_removed": 80000,
+    "biological_contamination_fraction": 0.08,
+    "technical_artifacts_removed": 120000,
+    "technical_artifacts_fraction": 0.12,
+    "total_removed": 200000,
+    "total_removed_fraction": 0.20,
+    "dedup_removed": 150000,
+    "dedup_fraction": 0.15,
+    "unique_reads": 850000,
+    "qc_survival_rate": 0.92
+  }
+}
